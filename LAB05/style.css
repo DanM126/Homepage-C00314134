@@ -1,0 +1,170 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background: #f4f4f4;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Headings */
+h3 {
+    color: darkred;
+}
+
+/* Speech boxes */
+blockquote {
+    background: #eee;
+    padding: 10px;
+    margin: 10px 0;
+    border-left: 4px solid #999;
+}
+
+/* =========================
+   MOBILE FIRST RESPONSIVE
+   ========================= */
+
+@media only screen and (min-width: 420px) {
+
+    nav {
+        position: fixed;
+        right: 0;
+        top: 30%;
+        width: 160px;
+        background-color: #f8f8f8;
+        border-left: 2px solid #ccc;
+    }
+
+    body {
+        margin-right: 180px;
+    }
+}body {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f9f7f1;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #eae6dc;
+    border-bottom: 2px solid #ccc;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+/* NAVIGATION */
+nav {
+    position: fixed;
+    top: 20%;
+    right: 0;
+    width: 120px;
+    background-color: #333;
+}
+
+nav a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #444;
+    text-align: center;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+/* MAIN CONTENT SPACING */
+section {
+    padding: 20px;
+    margin-right: 140px;
+}
+
+/* ACT HEADINGS */
+h2 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+/* CHARACTER NAMES */
+p b {
+    color: #000;
+}
+
+/* STAGE DIRECTIONS */
+i {
+    color: #666;
+}
+
+/* DIALOGUE */
+blockquote {
+    margin-left: 20px;
+    padding-left: 10px;
+    border-left: 3px solid #ccc;
+    font-style: italic;
+}
+
+/* BACK TO TOP LINKS */
+a[href="#top"] {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9em;
+}
+
+a[href="#top"]:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE DESIGN */
+@media only screen and (max-width: 600px) {
+    nav {
+        position: static;
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        width: 30%;
+        font-size: 0.9em;
+    }
+
+    section {
+        margin: 0;
+    }
+}
